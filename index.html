@@ -1,1037 +1,551 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>BOULAHCEN SOUFIANE</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="" />
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
-  <!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Soufiane Boulahcen — AI engineer, full-stack developer and data visualization specialist. AI research, machine learning, multimodal systems and web development.">
+  <meta name="theme-color" content="#0b1e3d">
+  <title>Soufiane Boulahcen — AI &amp; Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-	<link rel="shortcut icon" href="favicon.ico">
+<header class="site-header" id="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="Soufiane Boulahcen — home">
+      <span class="brand-mark">SB</span>
+      <span class="brand-text" style="display:block;color:var(--navy);font-family:var(--font-display);font-size:16px;font-weight:800;letter-spacing:-.03em;line-height:1.1">Soufiane Boulahcen<span>AI · Software · Data</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a class="nav-cta" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
 
-	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><span class="badge-dot"></span> AI ENGINEERING · FULL-STACK DEVELOPMENT · DATA VISUALIZATION</span>
+        <h1><span class="name">Soufiane Boulahcen</span><span class="role">Building intelligent systems and clear digital experiences.</span></h1>
+        <p class="hero-copy">I work across artificial intelligence and software development — from research experiments and multimodal models to responsive web applications. My recent master's research focuses on Moroccan Sign Language generation, evaluated with real datasets and reproducible baselines.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">View selected work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-light" href="Certificate/cv_Englis_SB.pdf" target="_blank" rel="noopener">Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>MSc AI &amp; Applications</strong><span>Ibn Zohr University · 2026</span></div>
+          <div><strong>Multimodal research</strong><span>MoSL generation thesis</span></div>
+          <div><strong>Full-stack practice</strong><span>Web4Jobs · Qwasar</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Research figure from the master's thesis">
+        <div class="art-glow"></div>
+        <div class="art-main reveal">
+          <img src="research/figure-mosl-pipeline.png" alt="Pipeline diagram from the Moroccan Sign Language generation thesis showing text encoding, pose extraction and autoregressive pose decoding">
+        </div>
+        <div class="art-chip one"><img src="assets/logos/pytorch.svg" alt=""> PyTorch</div>
+        <div class="art-chip two"><img src="assets/logos/python.svg" alt=""> Python</div>
+        <div class="art-note"><b>Research highlight</b> Multimodal sequence-to-sequence pipeline with a dedicated MoSL language attribute.</div>
+      </div>
+    </div>
+  </section>
 
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Flexslider  -->
-	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Flaticons  -->
-	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.min.css">
-	<!-- Owl Carousel -->
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+  <div class="strip" aria-label="Focus areas">
+    <div class="container strip-track">
+      <span>Artificial Intelligence</span><span>Machine Learning</span><span>Deep Learning</span><span>Natural Language Processing</span><span>Computer Vision</span><span>Data Visualization</span><span>Web Development</span>
+    </div>
+  </div>
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<script src="https://kit.fontawesome.com/66aa7c98b3.js" crossorigin="anonymous"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-dots"></div>
+        <div class="about-frame">
+          <img src="research/figure-openpose-keypoints.png" alt="OpenPose skeleton keypoints extracted from a sign language image in the master's thesis">
+        </div>
+        <div class="about-tag"><strong>AI + Web</strong><span>Research-minded developer focused on practical implementation.</span></div>
+      </div>
+      <div class="reveal">
+        <span class="section-label">About me</span>
+        <h2>Bridging AI research and software development</h2>
+        <p class="lead">I am Soufiane Boulahcen, an AI engineer and full-stack developer with a master's degree in Artificial Intelligence and Applications from Ibn Zohr University.</p>
+        <p>My work combines machine learning, data processing and web development. I have built deep learning projects in computer vision and NLP, worked with data analysis and visualization in Python, and developed responsive web projects with JavaScript-based tools and WordPress. I am particularly interested in careful evaluation: understanding what a model actually learns, where it fails, and which baseline it must beat.</p>
+        <p>My master's thesis studied Moroccan Sign Language generation through a faithful reimplementation of SignLLM-Base. The work compared supervised and reinforcement-learning objectives on a MoSL video corpus and benchmarked them against deterministic retrieval baselines.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>AI &amp; Applications</strong><span>Master's degree</span></div>
+          <div class="fact"><strong>MoSL generation</strong><span>Master's research</span></div>
+          <div class="fact"><strong>Web &amp; data</strong><span>Applied projects</span></div>
+        </div>
+        <a class="btn btn-dark" href="Certificate/cv_Englis_SB.pdf" target="_blank" rel="noopener">View professional CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </div>
+  </section>
 
-	</head>
-	<body>
-	<div id="colorlib-page">
-		<div class="container-wrap">
-		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
-		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
-			<div class="text-center">
-				<div class="author-img" style="background-image: url(images/image.png);"></div>
-				<h1 id="colorlib-logo"><a href="index.html">Soufiane BOULAHCEN</a></h1>
-				<span class="position"><a><b>A Full Stack Web Developer</b></a></span>
-			</div>
-			<nav id="colorlib-main-menu" role="navigation" class="navbar">
-				<div id="navbar" class="collapse">
-					<ul>
-						<li class="active"><a href="#" data-nav-section="home">Home</a></li>
-						<li><a href="#" data-nav-section="about">About</a></li>
-						<li><a href="#" data-nav-section="services">Services</a></li>
-						<li><a href="#" data-nav-section="skills">Skills</a></li>
-						<li><a href="#" data-nav-section="education">Education</a></li>
-						<li><a href="#" data-nav-section="experience">Experience</a></li>
-						<li><a href="#" data-nav-section="work">Additional Skills</a></li>
-						<li><a href="#" data-nav-section="blog">Projects</a></li>
-						<li><a href="#" data-nav-section="contact">Contact</a></li>
-					</ul>
-				</div>
-			</nav>
+  <!-- ================= WHAT I DO / EXPERTISE ================= -->
+  <section class="expertise" id="expertise">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="section-label">What I do</span>
+        <h2>Four connected areas of practice</h2>
+        <p>My profile is built around AI research, intelligent data work and the practical engineering needed to turn ideas into working digital products.</p>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card reveal">
+          <div>
+            <span class="exp-no">01 — AI &amp; MACHINE LEARNING</span>
+            <h3 class="exp-title">Model development &amp; evaluation</h3>
+            <p>Developing machine learning and deep learning solutions with attention to preprocessing, training setup, metrics and comparison against meaningful baselines.</p>
+            <div class="exp-tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span></div>
+          </div>
+          <div class="exp-img"><img src="research/figure-signllm-architecture.png" alt="SignLLM architecture figure from the master's thesis" loading="lazy"></div>
+        </article>
 
-			<div class="social-menu">
-  <ul>
-    <!-- GitHub -->
-    <li>
-      <a href="https://github.com/boulahcensoufiane" target="_blank">
-        <img src="images/GitHub_Logo.png" alt="GitHub" style="width: 30px; height: 24px; vertical-align: middle;">
-      </a>
-    </li>
+        <article class="expertise-card reveal">
+          <div>
+            <span class="exp-no">02 — NLP &amp; MULTIMODAL AI</span>
+            <h3 class="exp-title">Language and sign generation research</h3>
+            <p>Exploring text-conditioned generation and low-resource sign languages through sequence-to-sequence modeling, language attributes and pose representations.</p>
+            <div class="exp-tags"><span>MoSL</span><span>Transformers</span><span>Pose sequences</span></div>
+          </div>
+          <div class="exp-img"><img src="research/figure-input-pipeline.png" alt="Text input pipeline with MoSL language attribute from the thesis" loading="lazy"></div>
+        </article>
 
-    <!-- Instagram -->
-    <li>
-      <a href="https://www.instagram.com/soufianeboulahcen/" target="_blank">
-        <img src="images/Instg_Logo.png" alt="Instagram" style="width: 24px; height: 24px; vertical-align: middle;">
-      </a>
-    </li>
+        <article class="expertise-card reveal">
+          <div>
+            <span class="exp-no">03 — DATA SCIENCE &amp; PROCESSING</span>
+            <h3 class="exp-title">From raw data to useful signals</h3>
+            <p>Working with data cleaning, analysis, visualization and machine learning pipelines, including image processing and structured data workflows.</p>
+            <div class="exp-tags"><span>Pandas</span><span>NumPy</span><span>OpenCV</span><span>Visualization</span></div>
+          </div>
+          <div class="exp-img"><img src="research/figure-skeleton-3d.png" alt="3D skeleton keypoint visualization from the thesis" loading="lazy"></div>
+        </article>
 
-    <!-- LinkedIn -->
-    <li>
-      <a href="www.linkedin.com/in/soufiane-boulahcen-970350352" target="_blank">
-        <img src="images/LinkedIn_Logo.png" alt="LinkedIn" style="width: 24px; height: 24px; vertical-align: middle;">
-      </a>
-    </li>
-  </ul>
+        <article class="expertise-card reveal">
+          <div>
+            <span class="exp-no">04 — WEB &amp; DIGITAL SOLUTIONS</span>
+            <h3 class="exp-title">Responsive sites &amp; applications</h3>
+            <p>Building and maintaining responsive websites and web applications using HTML, CSS, JavaScript, PHP, Node.js, Express and WordPress.</p>
+            <div class="exp-tags"><span>JavaScript</span><span>PHP</span><span>WordPress</span><span>MySQL</span></div>
+          </div>
+          <div class="exp-img"><img src="images/Rest-API.jpg" alt="REST API development project screenshot from the existing portfolio" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="section-label">My skills</span>
+        <h2>Organized by how I use them</h2>
+        <p>A practical toolkit shaped by my projects, training and research — presented as groups of tools, not proficiency claims.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-group reveal">
+          <div class="skill-top"><div class="skill-symbol"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M4.9 4.9l2.8 2.8m8.6 8.6 2.8 2.8m0-14.2-2.8 2.8m-8.6 8.6-2.8 2.8"/></svg></div><h3>AI &amp; Machine Learning</h3></div>
+          <p>Model development, experimentation and evaluation across classical ML, deep learning and language tasks.</p>
+          <div class="logo-cloud">
+            <span class="logo-chip"><img src="assets/logos/python.svg" alt="">Python</span>
+            <span class="logo-chip"><img src="assets/logos/pytorch.svg" alt="">PyTorch</span>
+            <span class="logo-chip"><img src="assets/logos/tensorflow.svg" alt="">TensorFlow</span>
+            <span class="logo-chip"><img src="assets/logos/keras.svg" alt="">Keras</span>
+            <span class="logo-chip"><img src="assets/logos/scikit-learn.svg" alt="">Scikit-learn</span>
+            <span class="logo-chip plain">Machine Learning</span>
+            <span class="logo-chip plain">Deep Learning</span>
+            <span class="logo-chip plain">NLP</span>
+            <span class="logo-chip plain">Computer Vision</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <div class="skill-top"><div class="skill-symbol"><svg viewBox="0 0 24 24"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/><path d="M2 21h20"/></svg></div><h3>Data Science &amp; Processing</h3></div>
+          <p>Data preparation, analysis, visualization and image-processing workflows used in academic and web projects.</p>
+          <div class="logo-cloud">
+            <span class="logo-chip"><img src="assets/logos/numpy.svg" alt="">NumPy</span>
+            <span class="logo-chip"><img src="assets/logos/pandas.svg" alt="">Pandas</span>
+            <span class="logo-chip"><img src="assets/logos/opencv.svg" alt="">OpenCV</span>
+            <span class="logo-chip plain">Data Analysis</span>
+            <span class="logo-chip plain">Data Visualization</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <div class="skill-top"><div class="skill-symbol"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M14 4l-4 16"/></svg></div><h3>Programming &amp; Software</h3></div>
+          <p>Languages used across AI implementations, academic projects, freelance work and web development.</p>
+          <div class="logo-cloud">
+            <span class="logo-chip"><img src="assets/logos/python.svg" alt="">Python</span>
+            <span class="logo-chip"><img src="assets/logos/java.svg" alt="">Java</span>
+            <span class="logo-chip"><img src="assets/logos/javascript.svg" alt="">JavaScript</span>
+            <span class="logo-chip"><img src="assets/logos/sql.svg" alt="">SQL</span>
+            <span class="logo-chip"><img src="assets/logos/php.svg" alt="">PHP</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <div class="skill-top"><div class="skill-symbol"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg></div><h3>Web Development</h3></div>
+          <p>Front-end and back-end technologies for responsive interfaces, APIs, content sites and small applications.</p>
+          <div class="logo-cloud">
+            <span class="logo-chip"><img src="assets/logos/html5.svg" alt="">HTML</span>
+            <span class="logo-chip"><img src="assets/logos/css3.svg" alt="">CSS</span>
+            <span class="logo-chip"><img src="assets/logos/javascript.svg" alt="">JavaScript</span>
+            <span class="logo-chip"><img src="assets/logos/nodejs.svg" alt="">Node.js</span>
+            <span class="logo-chip"><img src="assets/logos/express.svg" alt="">Express.js</span>
+            <span class="logo-chip"><img src="assets/logos/wordpress.svg" alt="">WordPress</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <div class="skill-top"><div class="skill-symbol"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg></div><h3>Databases &amp; Tools</h3></div>
+          <p>Databases and environments used for development, analysis, version control and notebook-based experimentation.</p>
+          <div class="logo-cloud">
+            <span class="logo-chip"><img src="assets/logos/mongodb.svg" alt="">MongoDB</span>
+            <span class="logo-chip"><img src="assets/logos/sql.svg" alt="">SQL databases</span>
+            <span class="logo-chip"><img src="assets/logos/git.svg" alt="">Git</span>
+            <span class="logo-chip"><img src="assets/logos/linux.svg" alt="">Linux</span>
+            <span class="logo-chip"><img src="assets/logos/jupyter.svg" alt="">Jupyter Notebook</span>
+            <span class="logo-chip"><img src="assets/logos/googlecolab.svg" alt="">Google Colab</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <div class="skill-top"><div class="skill-symbol"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></div><h3>Research Practice</h3></div>
+          <p>Working methods developed through the master's thesis: reproducible experiments, ablations, baselines and technical reporting.</p>
+          <div class="logo-cloud">
+            <span class="logo-chip plain">Experiment design</span>
+            <span class="logo-chip plain">Model evaluation</span>
+            <span class="logo-chip plain">Technical writing</span>
+            <span class="logo-chip plain">Reproducibility</span>
+          </div>
+        </article>
+      </div>
+      <p class="skills-foot reveal">These categories reflect documented work in the CV, master's thesis, certificates and project repository history. They are not expert-level ratings.</p>
+    </div>
+  </section>
+
+  <!-- ================= SELECTED PROJECTS ================= -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">Featured projects</span>
+        <h2>Selected work and implementations</h2>
+        <p>A focused view of documented research and deep learning projects, with links to the related thesis and repository work.</p>
+      </div>
+      <div class="work-grid">
+        <article class="project-card reveal">
+          <div class="project-media contain"><img src="research/figure-mosl-pipeline.png" alt="Master's thesis pipeline for Moroccan Sign Language generation" loading="lazy"></div>
+          <div class="project-body">
+            <div class="project-kicker"><span class="pill dark">Master's research</span><span class="pill">2025–2026</span></div>
+            <h3>Multimodal Moroccan Sign Language Generation</h3>
+            <p>Graduation project at Ibn Zohr University: a faithful SignLLM-Base reimplementation adapted to MoSL, with Arabic/English conditioning, OpenPose keypoint extraction, pose compression and comparison of MSE, RL and RL+PLC training objectives.</p>
+            <div class="project-links">
+              <a href="PFE-Master/Rapport.pdf" target="_blank" rel="noopener">Read thesis <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+              <a href="research/figure-results-dtw.png" data-caption="Evaluation results from the master's thesis: autoregressive DTW by method" class="muted-link">View results figure</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="mini-stack reveal">
+          <article class="mini-project">
+            <img src="images/CNN.png" alt="CNN implementation visual" loading="lazy">
+            <div><h4>CNN implementation</h4><p>Convolutional neural network implementation shared on GitHub.</p><a href="https://github.com/soufianeboulahcen/CNN-implementation.git" target="_blank" rel="noopener">Repository →</a></div>
+          </article>
+          <article class="mini-project">
+            <img src="images/Segment.jpeg" alt="Image segmentation project visual" loading="lazy">
+            <div><h4>Image segmentation</h4><p>Computer vision work on partitioning images into meaningful regions.</p><a href="https://github.com/soufianeboulahcen/image_segmentation.git" target="_blank" rel="noopener">Repository →</a></div>
+          </article>
+          <article class="mini-project">
+            <img src="images/MLP.jpeg" alt="Multi-layer perceptron project visual" loading="lazy">
+            <div><h4>Multi-layer perceptrons</h4><p>Classification experiments with non-linear neural network models.</p><a href="https://github.com/soufianeboulahcen/Binary-Classification-MLP.git" target="_blank" rel="noopener">Repository →</a></div>
+          </article>
+          <article class="mini-project">
+            <img src="images/ddd.png" alt="PyTorch implementation project visual" loading="lazy">
+            <div><h4>PyTorch implementation</h4><p>Implementation work shared through the GitHub portfolio.</p><a href="https://github.com/soufianeboulahcen/implementation_Tp_pytorch.git" target="_blank" rel="noopener">Repository →</a></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESEARCH ================= -->
+  <section class="research" id="research">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">Research spotlight</span>
+        <h2>Multimodal Moroccan Sign Language Generation</h2>
+        <p>Master's thesis, Ibn Zohr University — Faculty Polydisciplinaire d'Ouarzazate, defended July 2026.</p>
+      </div>
+      <div class="research-layout">
+        <div class="research-copy reveal">
+          <p class="abstract">This research examines whether a faithful reimplementation of SignLLM-Base can learn Moroccan Sign Language from a recently released video corpus, and identifies the conditions under which the published methodology adds measurable value. The framework treats sign generation as a multimodal sequence-to-sequence problem: a Transformer text encoder processes Arabic input with a dedicated <strong>&lt;MoSL&gt;</strong> language attribute, while a Transformer pose decoder synthesizes a 3D skeletal pose sequence.</p>
+          <div class="research-stats">
+            <div class="research-stat"><strong>2,216</strong><span>video clips in the MoSL corpus</span></div>
+            <div class="research-stat"><strong>50</strong><span>skeletal keypoints per generated pose frame</span></div>
+            <div class="research-stat"><strong>3</strong><span>training objectives compared</span></div>
+            <div class="research-stat"><strong>DTW</strong><span>main evaluation metric</span></div>
+          </div>
+          <div class="finding">
+            <b>Key finding</b>
+            <p>None of the trained configurations surpassed deterministic retrieval baselines on this isolated-sign corpus. The thesis uses that result to delineate the data regime where SignLLM-style methods are effective, rather than overstating deployment readiness.</p>
+          </div>
+          <p class="abstract" style="margin-top:18px;color:#a9c1e4;font-size:13px">The system outputs skeletal pose sequences; conversion to signing video through an avatar was not implemented or evaluated in this work.</p>
+          <a class="btn btn-light" href="PFE-Master/Rapport.pdf" target="_blank" rel="noopener">Open full thesis (PDF) <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <div class="figure-stack reveal">
+          <figure class="figure-card">
+            <img src="research/figure-results-dtw.png" alt="Autoregressive DTW results comparing trained models and deterministic baselines from the thesis" loading="lazy">
+            <figcaption><b>Figure 5.1 — Autoregressive DTW on the test set</b><button type="button" data-zoom="research/figure-results-dtw.png" data-caption="Figure 5.1 — Autoregressive DTW on the test set, from the master's thesis">Expand</button></figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="research/figure-long-tail.png" alt="Long-tail distribution of clips per unique sign in the MoSL dataset from the thesis" loading="lazy">
+            <figcaption><b>Figure 4.3 — Long-tail sign distribution</b><button type="button" data-zoom="research/figure-long-tail.png" data-caption="Figure 4.3 — Long-tail distribution of clips per unique sign in MoSL, from the master's thesis">Expand</button></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE & EDUCATION ================= -->
+  <section class="timeline-section" id="experience">
+    <div class="container timeline-wrap">
+      <div class="reveal">
+        <span class="section-label">Experience</span>
+        <h2>Practical experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2026 — Present · Morocco</span>
+            <h3>Freelance Web Developer</h3>
+            <div class="timeline-place">Responsive websites for client needs</div>
+            <p>Design and development of responsive websites adapted to client requirements.</p>
+            <div class="timeline-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>PHP</span><span>MySQL</span></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Feb 2025 — Jul 2026</span>
+            <h3>Full-Stack Web Development Projects · Web4Jobs</h3>
+            <div class="timeline-place">Python data analysis · Visualization · Relational databases</div>
+            <p>Project-based work covering data analysis with Python, data visualization and relational database development.</p>
+            <div class="timeline-tags"><span>Python</span><span>Data Visualization</span><span>MySQL</span></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Feb 2026 — Jul 2026</span>
+            <h3>Graduation Project · Master's in AI</h3>
+            <div class="timeline-place">Ibn Zohr University — Multimodal Moroccan Sign Language Generation</div>
+            <p>Research, implementation and evaluation of a SignLLM-Base adaptation for a low-resource sign language.</p>
+            <div class="timeline-tags"><span>PyTorch</span><span>Transformers</span><span>OpenPose</span><span>DTW</span></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Mar 2023 — Jul 2023</span>
+            <h3>Graduation Project · Bachelor's Degree</h3>
+            <div class="timeline-place">Ibn Zohr University — Intelligent chatbot based on Deep Learning</div>
+            <p>Design and development of a chatbot using deep learning and natural language processing techniques.</p>
+            <div class="timeline-tags"><span>Python</span><span>Deep Learning</span><span>NLP</span></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Jun 2023</span>
+            <h3>Freelance Career Services</h3>
+            <div class="timeline-place">Application materials in German · Morocco</div>
+            <p>Prepared resumes, cover letters and motivation letters, and advised on email applications and online submissions.</p>
+            <div class="timeline-tags"><span>MS Office</span><span>LaTeX</span><span>Writing</span></div>
+          </article>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="section-label">Education</span>
+        <h2>Academic background</h2>
+        <div class="timeline" style="margin-top:24px">
+          <div class="edu-item"><span class="edu-year">2025–26</span><div><h3>Master's Degree — Artificial Intelligence and Applications</h3><p>Ibn Zohr University, Faculty Polydisciplinaire d'Ouarzazate, Morocco</p></div></div>
+          <div class="edu-item"><span class="edu-year">2025–26</span><div><h3>Full Stack Web Development Training</h3><p>Web4Jobs — front-end, back-end, databases and applied web projects</p></div></div>
+          <div class="edu-item"><span class="edu-year">2020–23</span><div><h3>Bachelor's Degree — Mathematical and Computer Sciences (SMIA)</h3><p>Ibn Zohr University, Ouarzazate, Morocco</p></div></div>
+          <div class="edu-item"><span class="edu-year">2018–19</span><div><h3>High School Diploma — Physical Sciences</h3><p>Boumalne Dades High School, Tinghir, Morocco</p></div></div>
+        </div>
+        <div class="finding" style="margin-top:26px;background:var(--sky);border-color:var(--line);color:var(--ink)">
+          <b style="color:var(--navy)">Additional training</b>
+          <p style="color:var(--muted)">Qwasar Silicon Valley: Preseason Data, Season 01, Season 02 Data Science and Introduction to Software Engineering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATES ================= -->
+  <section class="certificates" id="certificates">
+    <div class="container">
+      <div class="cert-head">
+        <div class="section-head reveal">
+          <span class="section-label">Certificates</span>
+          <h2>Verified learning, shown directly</h2>
+          <p>Real certificates from Web4Jobs, Qwasar and language assessment — presented as a visual gallery rather than a text list.</p>
+        </div>
+        <a class="btn btn-outline reveal" href="Certificate/cv_Englis_SB.pdf" target="_blank" rel="noopener">Full certification list in CV</a>
+      </div>
+      <div class="cert-grid">
+        <figure class="cert-card feature reveal">
+          <img src="Certificate/certafica-web4jobs/certificat-soufiane-boulahcen-20260305.png" alt="Web4Jobs certificate awarded to Soufiane Boulahcen" loading="lazy" data-zoom="Certificate/certafica-web4jobs/certificat-soufiane-boulahcen-20260305.png" data-caption="Web4Jobs certificate — Soufiane Boulahcen">
+          <div><h4>Web4Jobs — Full Stack Web Development</h4><span>2025–2026 · Certificate document</span></div>
+        </figure>
+        <figure class="cert-card reveal"><img src="Certificate/certafica-web4jobs/Data Analysis With Python.png" alt="Data Analysis with Python certificate" loading="lazy" data-zoom="Certificate/certafica-web4jobs/Data Analysis With Python.png" data-caption="Data Analysis with Python — Web4Jobs"><div><h4>Data Analysis with Python</h4><span>Web4Jobs · May 2026</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/certafica-web4jobs/Data Visualization.png" alt="Data Visualization certificate" loading="lazy" data-zoom="Certificate/certafica-web4jobs/Data Visualization.png" data-caption="Data Visualization — Web4Jobs"><div><h4>Data Visualization</h4><span>Web4Jobs · Jun 2026</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/certafica-web4jobs/Relational Database.png" alt="Relational Database certificate" loading="lazy" data-zoom="Certificate/certafica-web4jobs/Relational Database.png" data-caption="Relational Database — Web4Jobs"><div><h4>Relational Database</h4><span>Web4Jobs · Jul 2026</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/certafict Qwasir/Season 02 Data Science.png" alt="Qwasar Season 02 Data Science certificate" loading="lazy" data-zoom="Certificate/certafict Qwasir/Season 02 Data Science.png" data-caption="Season 02 Data Science — Qwasar Silicon Valley"><div><h4>Season 02 Data Science</h4><span>Qwasar Silicon Valley · Jul 2026</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/certafict Qwasir/Preseason Data.png" alt="Qwasar Preseason Data certificate" loading="lazy" data-zoom="Certificate/certafict Qwasir/Preseason Data.png" data-caption="Preseason Data — Qwasar Silicon Valley"><div><h4>Preseason Data</h4><span>Qwasar Silicon Valley · Feb 2026</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/certafict Qwasir/Season 01 Arc 01.png" alt="Qwasar Season 01 certificate" loading="lazy" data-zoom="Certificate/certafict Qwasir/Season 01 Arc 01.png" data-caption="Season 01 — Qwasar Silicon Valley"><div><h4>Season 01 — Software Engineering</h4><span>Qwasar Silicon Valley · 2026</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/B2-preview.png" alt="English B2 certificate document" loading="lazy" data-zoom="Certificate/B2-preview.png" data-caption="EF SET English Certificate — B2 (score 53/100)"><div><h4>EF SET English — B2</h4><span>Upper-intermediate · Nov 2024</span></div></figure>
+        <figure class="cert-card reveal"><img src="Certificate/cv-preview.png" alt="CV document preview listing certifications" loading="lazy" data-zoom="Certificate/cv_Englis_SB.pdf" data-caption="Full CV — certifications and project history"><div><h4>Certifications overview</h4><span>Backend APIs · MongoDB · English B2</span></div></figure>
+      </div>
+      <div class="cert-list reveal">
+        <div class="cert-list-item">Back End Development and APIs Certification — Web4Jobs · Apr 2026</div>
+        <div class="cert-list-item">Introduction to Software Engineering — Qwasar Silicon Valley · Mar 2026</div>
+        <div class="cert-list-item">MongoDB Database Administrator Path · Feb 2025</div>
+        <div class="cert-list-item">German B1 — TELC Institut, Agadir</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-left">
+          <span class="section-label">Get in touch</span>
+          <h2>Open to AI, data and web projects</h2>
+          <p>If you are looking for someone who combines research rigor with practical implementation, I would be glad to discuss your project or opportunity.</p>
+          <div class="contact-buttons">
+            <a class="btn btn-light" href="mailto:soufianesboulahcen@gmail.com">Send an email <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></a>
+            <a class="btn btn-light" href="Certificate/cv_Englis_SB.pdf" target="_blank" rel="noopener">Download CV <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <div class="contact-list">
+            <a class="contact-row" href="mailto:soufianesboulahcen@gmail.com"><span class="contact-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><strong>soufianesboulahcen@gmail.com</strong></span></a>
+            <a class="contact-row" href="tel:+212641264415"><span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><span><small>Phone</small><strong>+212 641 264 415</strong></span></a>
+            <a class="contact-row" href="https://www.linkedin.com/in/soufiane-boulahcen-970350352" target="_blank" rel="noopener"><span class="contact-icon"><img src="images/LinkedIn_Logo.png" alt=""></span><span><small>LinkedIn</small><strong>soufiane-boulahcen</strong></span></a>
+            <a class="contact-row" href="https://github.com/soufianeboulahcen" target="_blank" rel="noopener"><span class="contact-icon"><img src="images/GitHub_Logo.png" alt=""></span><span><small>GitHub</small><strong>soufianeboulahcen</strong></span></a>
+            <div class="contact-row"><span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Location</small><strong>Ait Sedrate Jbel Soufla, Tinghir, Morocco</strong></span></div>
+          </div>
+          <div class="langs"><span>Arabic — Native</span><span>Amazigh — Native</span><span>French — B1</span><span>English — B2 (EF SET)</span><span>German — B1</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <div><strong>Soufiane Boulahcen</strong> — AI research, software development and clear digital experiences.</div>
+    <div class="footer-links"><a href="#expertise">Expertise</a><a href="#work">Projects</a><a href="#research">Research</a><a href="#contact">Contact</a></div>
+    <div>© <span id="year">2026</span></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-inner">
+    <button type="button" id="lightbox-close" aria-label="Close preview">×</button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
 </div>
 
-		</aside>
+<script>
+  (function () {
+    'use strict';
+    const header = document.getElementById('site-header');
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav-links');
+    const navLinks = Array.from(nav.querySelectorAll('a'));
+    const sections = Array.from(document.querySelectorAll('main section[id]'));
+    const reveals = Array.from(document.querySelectorAll('.reveal'));
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightbox-img');
+    const lbCaption = document.getElementById('lightbox-caption');
+    const lbClose = document.getElementById('lightbox-close');
 
-		<div id="colorlib-main">
-			<section id="colorlib-hero" class="js-fullheight" data-section="home">
-				<div class="flexslider js-fullheight">
-					<ul class="slides">
-				   	<li style="background-image: url(images/Black1.png);">
-				   		<div class="overlay"></div>
-				   		<div class="container-fluid">
-				   			<div class="row">
-					   			<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
-					   				<div class="slider-text-inner js-fullheight">
-					   					<div class="desc">
-						   					<h1>Welcome <br><h2 style="text-shadow: 2px 2px; font-size: 40px;">I AM BOULAHCEN SOUFIANE</h2></h1>
-						   					<h2>A Full-Stack Developer, Web4Job student, and Python programmer. I specialize in building digital solutions to drive business growth and am currently advancing my skills as an AI Engineering student.</h2>
-												<p><a class="btn btn-primary btn-learn" href="CV.pdf">Download Resume <i class="icon-download4"></i></a></p>
-											</div>
-					   				</div>
-					   			</div>
-					   		</div>
-				   		</div>
-				   	</li>
-				  	</ul>
-			  	</div>
-			</section>
-			<section class="colorlib-about" data-section="about">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-										<span class="heading-meta">About Me</span>
-										<h2 class="colorlib-heading">Bridging the gap between software development and artificial intelligence</h2>
-										<p><strong>I am BOULAHCEN Soufiane</strong>, I'm a Master's student in Artificial Intelligence and Applications, driven by a deep curiosity for how intelligent systems can shape the future. Currently working as a Full-Stack Developer at AinnovateX while pursuing my advanced degree.
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-I love exploring the full AI pipeline — from data to deployment — and I've worked on projects in machine learning, deep learning, NLP, and computer vision using tools like Python, TensorFlow, PyTorch, and Django. My professional journey includes building enterprise solutions with Odoo ERP, creating dynamic web applications, and developing AI-powered systems. I've successfully delivered projects that increased company management efficiency by 15% and enhanced employee productivity by 20%.
+    function closeMenu() {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+    toggle.addEventListener('click', function () {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.forEach(function (link) { link.addEventListener('click', closeMenu); });
 
-Right now, I'm focused on Generative AI and Big Data analytics, always looking for ways to turn complex ideas into real, impactful solutions. I'm excited to grow in roles related to machine learning engineering, AI research, or data science — where I can keep learning and contribute to meaningful innovation.</p>
-								</div>
-							</div>
-							<div class="row">
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-									<div class="services color-1">
-										<span class="icon2"><i class="icon-bulb"></i></span>
-										<h3>Web Development</h3>
-									</div>
-								</div>
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-									<div class="services color-2">
-										<span class="icon2"><i class="icon-globe-outline"></i></span>
-										<h3>Web Design</h3>
-									</div>
-								</div>
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInTop">
-									<div class="services color-3">
-										<span class="icon2"><i class="icon-data"></i></span>
-										<h3>Software</h3>
-									</div>
-								</div>
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInBottom">
-									<div class="services color-4">
-										<span class="icon2"><i class="icon-phone3"></i></span>
-										<h3>Application</h3>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
+    function onScroll() {
+      header.classList.toggle('scrolled', window.scrollY > 12);
+      let current = sections[0] ? sections[0].id : '';
+      const offset = window.innerHeight * 0.34;
+      sections.forEach(function (section) {
+        if (section.getBoundingClientRect().top <= offset) current = section.id;
+      });
+      navLinks.forEach(function (link) {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
 
-			<section class="colorlib-services" data-section="services">
-    <div class="colorlib-narrow-content">
-        <div class="row">
-            <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-                <span class="heading-meta">What I Do?</span>
-                <h2 class="colorlib-heading">Here Are Some of My Expertise</h2>
-            </div>
-        </div>
-        <div class="row row-pt-md">
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px' });
+      reveals.forEach(function (el) { observer.observe(el); });
+    } else {
+      reveals.forEach(function (el) { el.classList.add('in'); });
+    }
 
-            <!-- Web Development -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-1">
-                    <span class="icon">
-                        <i class="icon-bulb"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Web Development</h3>
-                        <p>Developing web applications with Django and Python + Others</p>
-                    </div>
-                </div>
-            </div>
+    function openLightbox(src, caption) {
+      lbImg.src = src;
+      lbImg.alt = caption || 'Preview';
+      lbCaption.textContent = caption || '';
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      lbClose.focus();
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lbImg.src = '';
+      lbCaption.textContent = '';
+      document.body.style.overflow = '';
+    }
 
-            <!-- Software -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-5">
-                    <span class="icon">
-                        <i class="icon-data"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Software</h3>
-                        <p>Databases with (SQLite, JSON, MySQL, PostgreSQL) + Others</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Application -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-6">
-                    <span class="icon">
-                        <i class="icon-phone3"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Application</h3>
-                        <p>Mobile applications with JavaScript and React Native + Others</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- AI for IoT -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-3">
-                    <span class="icon">
-                        <i class="icon-robot"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>AI for IoT</h3>
-                        <p>Integrating AI in IoT systems for intelligent data processing, autonomous decision-making, and secure deployment in smart environments.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Deep Learning -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-2">
-                    <span class="icon">
-                        <i class="icon-layers"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Deep Learning</h3>
-                        <p>Designing and implementing neural networks for image recognition, speech processing, and complex predictive models.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- NLP -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-7">
-                    <span class="icon">
-                        <i class="icon-chat"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>NLP (Natural Language Processing)</h3>
-                        <p>Building AI systems to understand, process, and analyze human language for text analysis, sentiment detection, and conversational agents.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Generative AI -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-8">
-                    <span class="icon">
-                        <i class="icon-magic-wand"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Generative AI</h3>
-                        <p>Creating models capable of generating content such as text, images, or music, enhancing creativity and automation.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Big Data -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-4">
-                    <span class="icon">
-                        <i class="icon-graph"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Big Data</h3>
-                        <p>Handling and analyzing massive datasets using distributed computing and cloud platforms to extract meaningful insights.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Data Warehouse -->
-            <div class="col-md-4 text-center animate-box">
-                <div class="services color-5">
-                    <span class="icon">
-                        <i class="icon-database"></i>
-                    </span>
-                    <div class="desc">
-                        <h3>Data Warehouse</h3>
-                        <p>Designing centralized repositories for storing, organizing, and analyzing structured and semi-structured data efficiently.</p>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-<section class="colorlib-skills" data-section="skills">
-    <div class="colorlib-narrow-content">
-        <div class="row">
-            <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-                <h2 class="colorlib-heading animate-box">My Skills</h2>
-                <span class="heading-meta">A comprehensive toolkit for full-stack development, AI, and Data Science</span>
-            </div>
-        </div>
-        <div class="row">
-
-            <!-- Programming Languages -->
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-                <div class="progress-wrap">
-                    <h3>Python</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-4" role="progressbar" style="width:90%"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-                <div class="progress-wrap">
-                    <h3>C, C++, Java</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-5" role="progressbar" style="width:70%"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-                <div class="progress-wrap">
-                    <h3>SQL & NoSQL (MongoDB)</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-2" role="progressbar" style="width:75%"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- AI & Data Science -->
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-                <div class="progress-wrap">
-                    <h3>Machine Learning & Deep Learning</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-3" role="progressbar" style="width:85%"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-                <div class="progress-wrap">
-                    <h3>Scikit-learn, TensorFlow, PyTorch</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-6" role="progressbar" style="width:80%"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-                <div class="progress-wrap">
-                    <h3>NumPy, Pandas, OpenCV</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-1" role="progressbar" style="width:85%"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tools & Environments -->
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-                <div class="progress-wrap">
-                    <h3>Linux (Bash), Git, VS Code</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-5" role="progressbar" style="width:75%"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-                <div class="progress-wrap">
-                    <h3>Jupyter Notebook, Google Colab, Kaggle</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-2" role="progressbar" style="width:80%"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- AI Agents & Automation -->
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-                <div class="progress-wrap">
-                    <h3>Multi-Agent Systems & Prompt Engineering</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-3" role="progressbar" style="width:70%"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Data Engineering & BI -->
-            <div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-                <div class="progress-wrap">
-                    <h3>Power BI, Talend, Data Warehousing</h3>
-                    <div class="progress">
-                        <div class="progress-bar color-6" role="progressbar" style="width:75%"></div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-			<section class="colorlib-education" data-section="education">
-    <div class="colorlib-narrow-content">
-        <div class="row">
-            <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-                <span class="heading-meta">Education</span>
-                <h2 class="colorlib-heading animate-box">Education</h2>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-                <div class="fancy-collapse-panel">
-                    <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
-
-                        <!-- Master's Degree -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingOne">
-                                <h4 class="panel-title">
-                                    <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                        Master's Degree – Artificial Intelligence and Applications
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
-                                <div class="panel-body">
-                                    <p>Master's Degree – Artificial Intelligence and Applications, Faculté Polydisciplinaire d’Ouarzazate (FPO)</p>
-                                    <p>Modules: Deep Learning, NLP, IA générative, Big Data, Data Warehouse, Internet of Things ...</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Web4Jobs Training -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingWeb4Jobs">
-                                <h4 class="panel-title">
-                                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseWeb4Jobs" aria-expanded="false" aria-controls="collapseWeb4Jobs">
-                                        Web4Jobs Training – Web Development Program
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseWeb4Jobs" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingWeb4Jobs">
-                                <div class="panel-body">
-                                    <p>Web4Jobs – Intensive Web Development Training Program.</p>
-                                    <ul>
-                                        <li>Front-end: HTML5, CSS3, JavaScript, Bootstrap, React.</li>
-                                        <li>Back-end: Python, Django, Flask.</li>
-                                        <li>Database: SQL (MySQL, PostgreSQL), NoSQL (MongoDB).</li>
-                                        <li>Tools & Environments: Git, VS Code, Jupyter Notebook, Google Colab.</li>
-                                        <li>Project-based learning: real web projects from scratch.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- German -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingGerman">
-                                <h4 class="panel-title">
-                                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseGerman" aria-expanded="false" aria-controls="collapseGerman">
-                                        German
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseGerman" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingGerman">
-                                <div class="panel-body">
-                                    <p>From 2023 to the present, I have embarked on an exciting journey to learn German. Through dedication and practice, I have gained a deeper understanding of the language, expanded my linguistic horizons, and fostered cultural connections.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- German B1 Certificate -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingGermanB1">
-                                <h4 class="panel-title">
-                                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseGermanB1" aria-expanded="false" aria-controls="collapseGermanB1">
-                                        German B1 Certificate
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseGermanB1" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingGermanB1">
-                                <div class="panel-body">
-                                    <p>German B1 Certificate, <strong>TELC</strong> Institut Munich Agadir, Morocco.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Bachelor's Degree -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingBachelor">
-                                <h4 class="panel-title">
-                                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseBachelor" aria-expanded="false" aria-controls="collapseBachelor">
-                                        Bachelor’s Degree
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseBachelor" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingBachelor">
-                                <div class="panel-body">
-                                    <p>Bachelor’s Degree in Mathematics, Computer Science, and Applications, <strong>Ibn Zohr University</strong>, Ouarzazate, Morocco.</p>
-                                    <ul>
-                                        <li>Learned various programming languages, databases, and fundamentals of computer science.</li>
-                                        <li>Studied mathematics and computational models extensively.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Diploma in IT -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingDiploma">
-                                <h4 class="panel-title">
-                                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseDiploma" aria-expanded="false" aria-controls="collapseDiploma">
-                                        Diploma in Information Technology
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseDiploma" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingDiploma">
-                                <div class="panel-body">
-                                    <p>University Diploma in Mathematics, Computer Science, and Applications, <strong>Ibn Zohr University</strong>, Ouarzazate, Morocco.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- High School Diploma -->
-                        <div class="panel panel-default">
-                            <div class="panel-heading" role="tab" id="headingHighSchool">
-                                <h4 class="panel-title">
-                                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseHighSchool" aria-expanded="false" aria-controls="collapseHighSchool">
-                                        High School Diploma
-                                    </a>
-                                </h4>
-                            </div>
-                            <div id="collapseHighSchool" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingHighSchool">
-                                <div class="panel-body">
-                                    <p>High School Diploma in Sciences Physiques, <strong>Lycée Boumalne Dades</strong>, Tinghir, Morocco.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-	<section class="colorlib-experience" data-section="experience">
-    <div class="colorlib-narrow-content">
-        <div class="row">
-            <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-                <span class="heading-meta">Experience</span>
-                <h2 class="colorlib-heading animate-box">Professional Internships & Projects</h2>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-md-12">
-                <div class="timeline-centered">
-
-                    <!-- Master Project (Present - FIRST) -->
-                    <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-                        <div class="timeline-entry-inner">
-                            <div class="timeline-icon color-1">
-                                <i class="icon-pen2"></i>
-                            </div>
-                            <div class="timeline-label">
-                                <h2>
-                                    <a>Master Projects – Artificial Intelligence</a>
-                                    <span>2024 – Present | IBN Zohr University, FPO Ouarzazate</span>
-                                </h2>
-                                <ul>
-                                    <li>Working on Machine Learning and AI research projects.</li>
-                                    <li>Designing algorithms for data analysis and prediction.</li>
-                                    <li>Implementing and evaluating AI models on real-world datasets.</li>
-                                </ul>
-                                <button>Python</button>
-                                <button>Machine Learning</button>
-                                <button>Data Analysis</button>
-                                <button>AI</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Freelance Experience -->
-                    <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-                        <div class="timeline-entry-inner">
-                            <div class="timeline-icon color-2">
-                                <i class="icon-pen2"></i>
-                            </div>
-                            <div class="timeline-label">
-                                <h2><a>Freelance: Career Services, Morocco</a> <span>June 2023</span></h2>
-                                <ul>
-                                    <p>I provide freelance expert services to assist individuals in creating professional and impactful job applications in German.</p>
-                                    <li>Creating resumes and application materials.</li>
-                                    <li>Writing cover letters and motivation letters.</li>
-                                    <li>Advising on email applications and online submissions.</li>
-                                    <li>Assisting with work references.</li>
-                                    <li>Organizing and optimizing application materials.</li>
-                                </ul>
-                                <button>MS Office</button>
-                                <button>LaTeX</button>
-                                <button>Creative Writing</button>
-                                <button>Analysis</button>
-                                <button>Canva</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- PFE Project -->
-                    <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-                        <div class="timeline-entry-inner">
-                            <div class="timeline-icon color-2">
-                                <i class="icon-pen2"></i>
-                            </div>
-                            <div class="timeline-label">
-                                <h2><a>PFE: Development of a Chatbot based on Deep Learning and NLP</a> <span>Feb. 2023 – July 2023</span></h2>
-                                <ul>
-                                    <li>Creating the website.</li>
-                                    <li>Developing a responsive website for scientific journals.</li>
-                                    <li>Website design in Visual Studio Code.</li>
-                                </ul>
-                                <button>Python</button>
-                                <button>Django</button>
-                                <button>JavaScript</button>
-                                <button>HTML</button>
-                                <button>CSS</button>
-                                <button>API</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Bachelor Project -->
-                    <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-                        <div class="timeline-entry-inner">
-                            <div class="timeline-icon color-3">
-                                <i class="icon-pen2"></i>
-                            </div>
-                            <div class="timeline-label">
-                                <h2><a>Bachelor Projects – Development of a Deep Learning Chatbot</a> <span>2021 – 2022</span></h2>
-                                <ul>
-                                    <li>Designed and built an intelligent chatbot.</li>
-                                    <li>Used Deep Learning models for NLP.</li>
-                                </ul>
-                                <button>Python</button>
-                                <button>TensorFlow</button>
-                                <button>PyTorch</button>
-                                <button>NLTK</button>
-                                <button>OpenCV</button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- IDS Project -->
-                    <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-                        <div class="timeline-entry-inner">
-                            <div class="timeline-icon color-4">
-                                <i class="icon-pen2"></i>
-                            </div>
-                            <div class="timeline-label">
-                                <h2><a>Intrusion Detection System (IDS) using Machine Learning</a> <span>2022 – 2023</span></h2>
-                                <ul>
-                                    <li><strong>Objective:</strong> Detect malicious activities.</li>
-                                    <li><strong>Data:</strong> NSL-KDD, CICIDS datasets.</li>
-                                    <li><strong>Technologies:</strong> Python, Scikit-learn.</li>
-                                    <li><strong>Results:</strong> Improved anomaly detection.</li>
-                                </ul>
-                                <button>Python</button>
-                                <button>Scikit-learn</button>
-                                <button>Machine Learning</button>
-                                <button>Data Analysis</button>
-                            </div>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-			<section class="colorlib-work" data-section="work">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My Additional Skills</span>
-							<h2 class="colorlib-heading animate-box">Additional Skills</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/Mngodb.png);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">MongoDB Python Developer Path</a></h3>
-										<span>Certificate</span>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/aa.png);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Sciences et analyses des données</a></h3>
-										<span>Certificate</span>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/cc1.png);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Certi cat d'anglais</a></h3>
-										<span>Certificate</span>
-									</div>
-								</div>
-							</div>
-						</div>
-
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInBottom">
-							<div class="project" style="background-image: url(images/MongoDB1.png);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">MongoDB Database Administrator Tools</a></h3>
-										<span>Certificate</span>
-									</div>
-								</div>
-							</div>
-						</div>
-
-				</div>
-			</section>
-
-			<section class="colorlib-blog" data-section="blog">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Projects</span>
-							<h2 class="colorlib-heading">Some Projects</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/implementation_Tp_pytorch.git" class="blog-img"><img src="images/ggg.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>Oct. 2025</small> | <small>pytorch-implementation</small> | <small><i class="icon-bubble3"></i> 4</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">pytorch</a></h3>
-									<p>In PyTorch, TP refers to Tensor Parallelism, a technique used for training massive models, such as large-scale Transformer architectures, that do not fit onto a single GPU. It is a form of model parallelism that distributes model parameters across multiple devices to handle extremely large tensors.
-While the PyTorch nn.Transformer module provides a simple, built-in implementation, a custom implementation provides a deeper understanding of the model's inner workings.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/CNN-implementation.git" class="blog-img"><img src="images/CNN.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>Oct. 2025</small> | <small>CNN-implementation </small> | <small><i class="icon-bubble3"></i> 4</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/CNN-implementation.git">CNN</a></h3>
-									<p>A Convolutional Neural Network (CNN), also known as ConvNet, is a specialized type of deep learning algorithm mainly designed for tasks that necessitate object recognition, including image classification, detection, and segmentation. CNNs are employed in a variety of practical scenarios, such as autonomous vehicles, security camera systems, and others.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/image_segmentation.git" class="blog-img"><img src="images/Segment.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>Oct. 2024</small> | <small>Image Segmentation : Techniques and Applications</small> | <small><i class="icon-bubble3"></i> 4</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/image_segmentation.git">Image Segmentation</a></h3>
-									<p>Image segmentation is a computer vision technique that partitions an image into multiple meaningful regions or segments to simplify its representation and make analysis easier. </p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/Binary-Classification-MLP.git" class="blog-img"><img src="images/MLP.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>MLPs</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/Binary-Classification-MLP.git">Multi-Layer Perceptrons (MLPs)</a></h3>
-									<p>Multi-Layer Perceptrons (MLPs) are a type of neural network commonly used for classification tasks where the relationship between features and target labels is non-linear. They are particularly effective when traditional linear models are insufficient to capture complex patterns in data. This includes image recognition, text classification and many more. In this article we’ll focus on how to implement classification using MLPs.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/transfer_learning.git" class="blog-img"><img src="images/aa.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Transfer Learning</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/transfer_learning.git">Transfer Learning Projects in Deep Learning </a></h3>
-									<p>Transfer learning projects in deep learning involve leveraging pre-trained models, which have already learned features and patterns from large datasets, and adapting them to new, related tasks. This approach offers benefits such as reduced training data requirements, faster development, lower computational costs, and often improved model accuracy.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/Binary-Classification-MLP.git" class="blog-img"><img src="images/ddd.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2025</small> | <small>Classification Using Sklearn Multi-layer Perceptron</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/Binary-Classification-MLP.git">Multi-Layer Perceptrons (MLPs)</a></h3>
-									<p>Multi-Layer Perceptrons (MLPs) are a type of neural network commonly used for classification tasks where the relationship between features and target labels is non-linear. They are particularly effective when traditional linear models are insufficient to capture complex patterns in data. This includes image recognition, text classification and many more. In this article we’ll focus on how to implement classification using MLPs.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/Convolution_Filters_on_Images.git" class="blog-img"><img src="images/rr.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2025</small> | <small>Image Convolution Filtering</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/Convolution_Filters_on_Images.git">Image Convolution Filtering</a></h3>
-									<p>Convolution is one of the most important concepts in signal processing and a precursor topic to understanding Convolutional Neural Networks. There is a lot of complex mathematical theory that can be explored. In basic terms, a convolution is a mathematical operation on two functions that produce a third function. In this article, we explore an application of convolution in the realm of digital image processing.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/soufianeboulahcen/cnn_lenet5.git" class="blog-img"><img src="images/cc.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2025</small> | <small>Break Down Lenet-5</small></span>
-									<h3><a href="https://github.com/soufianeboulahcen/cnn_lenet5/tree/main/cnn-lenet5-main">LeNet-5-CNN </a></h3>
-									<p>LeNet-5 architecture is one of the simple architecture than other architectures of the convolutional neural network, and it is easy to understand and implement. </p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/cac.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Python Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Calculator</a></h3>
-									<p>"Python Calculator" is a versatile Python script for efficient mathematical calculations. It simplifies arithmetic, statistical analysis, and complex modeling tasks effortlessly, delivering fast and accurate results. An essential tool for computational projects in your portfolio.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/sna.jpg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Python Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Snake Game</a></h3>
-									<p>A snake game is a classic video game where the player controls a growing snake that collects food while avoiding walls or its own tail. A simple and addictive game that requires skill.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/bb.webp" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Python Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Coffee Machine</a></h3>
-									<p>A coffee machine is a practical device that prepares coffee. It grinds coffee beans, brews coffee, and delivers fresh, aromatic coffee at the push of a button. Ideal for coffee lovers.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/cac.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Python | Full Stack Web Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Data Extraction</a></h3>
-									<p>Data extraction refers to the process of collecting and capturing information from various sources such as texts, documents, or databases. This is often done automatically to gain useful insights and information for analysis or other purposes.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/in.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Python | Full Stack Web Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Automating Job Applications on LinkedIn</a></h3>
-									<p>Automating job applications on LinkedIn refers to the use of software or tools to streamline the process of applying for job opportunities on LinkedIn. This may include gathering information, customizing application materials, and submitting applications to make the process more efficient.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/nn.webp" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Full Stack Web Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Blog with Users</a></h3>
-									<p>A blog with users refers to an online platform where multiple users can publish, discuss, and interact with content. This platform allows various authors to create their own posts and share them with other users, fostering a diverse and interactive community.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/dd.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Full Stack Web Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Authentication with Flask</a></h3>
-									<p>Authentication with Flask refers to implementing a security system in a web application built with the Python Flask web framework.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/fl.jpg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Flask Full Stack Web Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Coffee Project with Flask</a></h3>
-									<p>A coffee project with Flask could be a web application related to coffee. This may include features like displaying coffee varieties, preparation methods, recipes, or coffee shop reviews.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/boulahcensoufiane" class="blog-img"><img src="images/pr.jpg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com"></a>
-								<div class="desc">
-									<span><small>2022</small> | <small>Python Developer</small></span>
-									<h3><a href="https://github.com/boulahcensoufiane">Pomodoro Start</a></h3>
-									<p>"Pomodoro Start" could refer to the beginning of the Pomodoro Technique. This technique involves dividing work time into short intervals (typically 25 minutes) followed by a short break.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section class="colorlib-contact" data-section="contact">
-    <div class="colorlib-narrow-content">
-        <div class="row">
-            <div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-                <span class="heading-meta">Get in Touch</span>
-                <h2 class="colorlib-heading">Contact & Personal Info</h2>
-            </div>
-        </div>
-        <div class="row">
-            <!-- Contact Info -->
-            <div class="col-md-5">
-                <!-- LinkedIn with logo -->
-                <div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-                    <div class="colorlib-icon" style="background-color:#0A66C2; border-radius:50%; display:flex; justify-content:center; align-items:center; width:40px; height:40px;">
-                        <i class="icon-linkedin" style="color:white;"></i>
-                    </div>
-                    <div class="colorlib-text">
-                        <p><a href="www.linkedin.com/in/soufiane-boulahcen-970350352" target="_blank">LinkedIn</a></p>
-                    </div>
-                </div>
-
-                <!-- GitHub -->
-                <div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-                    <div class="colorlib-icon" style="background-color:#333; border-radius:50%; display:flex; justify-content:center; align-items:center; width:40px; height:40px;">
-                        <i class="icon-github" style="color:white;"></i>
-                    </div>
-                    <div class="colorlib-text">
-                        <p><a href="https://github.com/boulahcensoufiane" target="_blank">GitHub</a></p>
-                    </div>
-                </div>
-
-                <!-- Phone -->
-                <div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-                    <div class="colorlib-icon"><i class="icon-phone"></i></div>
-                    <div class="colorlib-text">
-                        <p><a href="tel://+212641264415">(+212) 641264415</a></p>
-                    </div>
-                </div>
-
-                <!-- Email -->
-                <div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-                    <div class="colorlib-icon"><i class="icon-globe-outline"></i></div>
-                    <div class="colorlib-text">
-                        <p><a href="mailto:soufianesboulahcen@gmail.com">soufianesboulahcen@gmail.com</a></p>
-                    </div>
-                </div>
-
-                <!-- Address -->
-                <div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-                    <div class="colorlib-icon"><i class="icon-map"></i></div>
-                    <div class="colorlib-text">
-                        <p>Ait Sedrate Jebel Soufla, Tinghir, Morocco</p>
-                    </div>
-                </div>
-
-                <!-- Personal Info -->
-                <div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-                    <div class="colorlib-icon"><i class="icon-user"></i></div>
-                    <div class="colorlib-text">
-                        <p>Born on: 27/05/2000</p>
-                        <p>Status: Single</p>
-                        <p>Driving License: B</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Languages -->
-            <div class="col-md-7 col-md-push-1">
-                <div class="container1" id="body">
-                    <h1 style="font-family: Playfair Display, Georgia, serif;">Languages</h1>
-                    <ul style="list-style-type: none; padding-left: 0;">
-                        <li><strong>German:</strong> Learning</li>
-                        <li><strong>English:</strong> Learning</li>
-                        <li><strong>French:</strong> Good reading, writing, and speaking skills</li>
-                        <li><strong>Arabic:</strong> Good reading, writing, and speaking skills</li>
-                        <li><strong>Tamazight:</strong> Good reading, writing, and speaking skills</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-
-		</div><!-- end:colorlib-main -->
-	</div><!-- end:container-wrap -->
-	</div><!-- end:colorlib-page -->
-
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Flexslider -->
-	<script src="js/jquery.flexslider-min.js"></script>
-	<!-- Owl carousel -->
-	<script src="js/owl.carousel.min.js"></script>
-	<!-- Counters -->
-	<script src="js/jquery.countTo.js"></script>
-
-	<!-- MAIN JS -->
-	<script src="js/main.js"></script>
-
-	</body>
+    document.querySelectorAll('[data-zoom]').forEach(function (el) {
+      el.addEventListener('click', function (event) {
+        event.preventDefault();
+        openLightbox(el.getAttribute('data-zoom'), el.getAttribute('data-caption') || el.alt || '');
+      });
+    });
+    lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', function (event) {
+      if (event.target === lightbox || event.target === lbImg) closeLightbox();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        closeLightbox();
+        closeMenu();
+      }
+    });
+  })();
+</script>
+</body>
 </html>

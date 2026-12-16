@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+.idea/
+.sass-cache/
+
+# Language documents that conflict with the published B1 claim.
+# Kept locally, excluded from the deployed portfolio.
+Certificate/B2.pdf
+Certificate/B2-preview.png

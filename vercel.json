@@ -1,1 +1,1 @@
-{"version": 2}
+{"version": 2, "builds": {"/*": "index.html"}, "routes": [{"src": "/(.*)", "dest": "/index.html"}]}

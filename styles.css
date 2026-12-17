@@ -81,7 +81,7 @@ h4{font-size:16px;font-weight:800}
 .strip-track span::after{content:"";width:5px;height:5px;border-radius:50%;background:#477bd0}
 .strip-track span:last-child::after{display:none}
 .about{background:#fff}
-.about-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:72px;align-items:center}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .about-visual{position:relative}
 .about-frame{padding:12px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(150deg,#f7faff,#e8f0ff);box-shadow:var(--shadow)}
 .about-frame img{width:100%;border-radius:16px;background:#fff}
@@ -287,7 +287,7 @@ h4{font-size:16px;font-weight:800}
 div.contact-row:hover{transform:none;border-color:var(--line)}
 
 /* About portrait and research thumbnail */
-.about-portrait{max-width:390px;margin-inline:auto;aspect-ratio:1/1;overflow:hidden}
+.about-portrait{max-width:500px;width:100%;aspect-ratio:1/1;overflow:hidden;margin:0}
 .about-portrait img{height:100%;object-fit:cover;object-position:50% 35%}
 .about-research-thumb{position:absolute;right:-18px;bottom:-30px;width:210px;margin:0;padding:8px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
 .about-research-thumb img{width:100%;border-radius:10px;background:#f6f9fe}
